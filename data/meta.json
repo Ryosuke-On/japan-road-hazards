@@ -1,0 +1,15 @@
+{
+  "source": "© OpenStreetMap contributors",
+  "sourceUrl": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL 1.0",
+  "note": "OpenStreetMap のデータを加工して作成した派生データベースです（ODbL 1.0）。",
+  "generatedAt": "2026-08-15",
+  "tileDeg": 0.2,
+  "tileCount": 794,
+  "featureCount": 67727,
+  "counts": {
+    "junction3": 12633,
+    "junction4plus": 13880,
+    "levelCrossing": 41214
+  }
+}

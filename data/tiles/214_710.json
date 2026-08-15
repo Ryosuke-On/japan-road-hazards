@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [142.003187, 42.904015]}, "properties": {"id": "levelCrossing-1687171249", "kind": "levelCrossing"}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [142.017247, 42.910139]}, "properties": {"id": "levelCrossing-1687172358", "kind": "levelCrossing"}}]}
