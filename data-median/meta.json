@@ -1,0 +1,21 @@
+{
+  "source": "© OpenStreetMap contributors",
+  "sourceUrl": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL 1.0",
+  "repository": "https://github.com/Ryosuke-On/japan-road-hazards",
+  "note": "OpenStreetMap のデータを加工して作成した派生データベースです（ODbL 1.0）。",
+  "generatedAt": "2026-08-15",
+  "tileDeg": 0.2,
+  "cellsPerTile": 900,
+  "roadTypes": [
+    "motorway",
+    "primary",
+    "secondary",
+    "trunk"
+  ],
+  "minLanes": 2,
+  "pairSearchM": 45.0,
+  "pairAngleToleranceDeg": 35.0,
+  "tileCount": 672,
+  "cellCount": 1401841
+}
